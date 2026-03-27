@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tundunse - Каталог файлов</title>
+    <link rel="stylesheet" href="styles/main.css">
+</head>
+<body>
+    <header class="header">
+        <div class="container">
+            <h1 class="logo">Tundunse</h1>
+            <nav class="nav">
+                <a href="#files">Файлы</a>
+                <a href="#categories">Категории</a>
+                <a href="#upload">Загрузить</a>
+            </nav>
+        </div>
+    </header>
+
+    <main class="main">
+        <section id="hero" class="hero hero-tundunse">
+            <div class="container">
+                <h2>Каталог файлов для скачивания</h2>
+                <p>Находите и загружайте файлы из экосистемы Gitiyverse</p>
+                <div class="search-box">
+                    <input type="text" placeholder="Поиск файлов..." class="search-input">
+                    <button class="btn btn-primary">Найти</button>
+                </div>
+            </div>
+        </section>
+
+        <section id="categories" class="section">
+            <div class="container">
+                <h3>Категории</h3>
+                <div class="categories-grid">
+                    <div class="category-card">
+                        <span class="category-icon">📄</span>
+                        <h4>Документы</h4>
+                        <p>PDF, DOCX, TXT</p>
+                    </div>
+                    <div class="category-card">
+                        <span class="category-icon">🎵</span>
+                        <h4>Аудио</h4>
+                        <p>MP3, FLAC, WAV</p>
+                    </div>
+                    <div class="category-card">
+                        <span class="category-icon">🎬</span>
+                        <h4>Видео</h4>
+                        <p>MP4, AVI, MKV</p>
+                    </div>
+                    <div class="category-card">
+                        <span class="category-icon">🖼️</span>
+                        <h4>Изображения</h4>
+                        <p>PNG, JPG, SVG</p>
+                    </div>
+                    <div class="category-card">
+                        <span class="category-icon">📦</span>
+                        <h4>Архивы</h4>
+                        <p>ZIP, RAR, 7Z</p>
+                    </div>
+                    <div class="category-card">
+                        <span class="category-icon">💻</span>
+                        <h4>Программы</h4>
+                        <p>EXE, DEB, APP</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="files" class="section">
+            <div class="container">
+                <h3>Последние файлы</h3>
+                <div class="files-list">
+                    <div class="file-item">
+                        <div class="file-info">
+                            <span class="file-icon">📄</span>
+                            <div class="file-details">
+                                <h4>Gitiyverse_Overview.pdf</h4>
+                                <p>Размер: 2.4 MB | Загружен: 2 часа назад</p>
+                            </div>
+                        </div>
+                        <button class="btn btn-download">Скачать</button>
+                    </div>
+                    <div class="file-item">
+                        <div class="file-info">
+                            <span class="file-icon">🎵</span>
+                            <div class="file-details">
+                                <h4>Spectrum_Intro.mp3</h4>
+                                <p>Размер: 5.1 MB | Загружен: 5 часов назад</p>
+                            </div>
+                        </div>
+                        <button class="btn btn-download">Скачать</button>
+                    </div>
+                    <div class="file-item">
+                        <div class="file-info">
+                            <span class="file-icon">📦</span>
+                            <div class="file-details">
+                                <h4>Gitiy_Linux_LiteBlend.iso</h4>
+                                <p>Размер: 1.8 GB | Загружен: 1 день назад</p>
+                            </div>
+                        </div>
+                        <button class="btn btn-download">Скачать</button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="upload" class="section upload-section">
+            <div class="container">
+                <h3>Загрузить файл</h3>
+                <div class="upload-area">
+                    <p>Перетащите файл сюда или нажмите для выбора</p>
+                    <input type="file" id="fileInput" class="file-input">
+                    <button class="btn btn-primary">Выбрать файл</button>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2024 Tundunse. Часть экосистемы Gitiyverse.</p>
+        </div>
+    </footer>
+
+    <script src="scripts/main.js"></script>
+</body>
+</html>
